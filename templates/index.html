@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Math App</title>
+</head>
+<body>
+    <h1>Math Operations</h1>
+    <form action="/calculate" method="get">
+        <input type="number" name="num1" placeholder="Enter number 1" step="any" required>
+        <input type="number" name="num2" placeholder="Enter number 2" step="any" required>
+
+        <select name="operation" required>
+            <option value="sum">Summation</option>
+            <option value="subtract">Substraction</option>
+            <option value="multiply">Multiplication</option>
+        </select>
+
+        <button type="submit">Calculate</button>
+    </form>
+</body>
+</html>
